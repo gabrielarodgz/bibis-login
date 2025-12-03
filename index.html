@@ -1,0 +1,120 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=w, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+    <title>Login</title>
+    <style>
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: 0;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+
+    background: pink;
+}
+
+.login-container{
+    background: white;
+    text-align: center;
+    position: relative;
+    padding: 50px 40px;
+    border-radius: 12px;
+    width: 300px;
+    box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.4);
+
+}
+
+.login-container h2{
+    margin-bottom: 35px;
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.login-container input{
+    width: 100%;
+    margin: 15px 0;
+    padding: 10px 0;
+    border-radius: 10px;
+    border: 2px solid rgb(235, 198, 210);
+    font-size: 16px;
+    box-shadow: 0 4px 1px rgba(220, 99, 184, 0.1);
+    transition: all 0.3s ease;
+}
+
+.login-container :placeholder-shown{
+    padding-left: 3px;
+}
+
+.login-container input:focus{
+    outline: none;
+    border-color: rgb(163, 115, 130);
+    box-shadow: 0 4px 1px rgba(189, 86, 158, 0.237);
+    transform: translateY(-2px);
+}
+
+.login-container button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    background: pink;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.login-container button:hover{
+    background: pink;
+    transform: translate(-2px);
+    box-shadow: 0 4px 15px rgba(189, 86, 158, 0.237);
+
+}
+
+.login-container button:active{
+    margin-top: 20px;
+    font-size: 14px;
+    color: pink;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.login-container 
+
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <h2>Login</h2>
+        <form>
+            <input type="text" placeholder="Usuário" required>
+            <input type="password" placeholder="Senha" required>
+            <button type="submit">Entrar</button>
+        </form>
+        <p>Esqueceu a senha?</p>
+    </div>
+</body>
+</html>
